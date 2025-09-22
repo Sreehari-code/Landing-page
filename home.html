@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expedica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+<style>
+    ul li img{
+        
+        border-radius: 50%;
+    
+    }
+    
+    ul li h1{
+         white-space: nowrap;
+    overflow: hidden;
+    animation: type 6s infinite;
+    }
+    @keyframes type{
+        0%{
+            width: 0;
+        }
+        20%{
+            width:8ch;
+            translate: 30s;
+        
+        }
+        30%{
+            width:8ch;
+        }
+        40%{
+            width:8ch;
+        }
+        50%{
+            width:8ch;
+        }
+        60%{
+            width:8ch;
+        }
+        70%{
+            width:8ch;
+        }
+        80%{
+            width:8ch;
+        }
+        100%{
+            width: 0;
+        }
+    }
+    a{
+        animation: slide 2s  alternate;
+    }
+    @keyframes slide{
+        0%{
+            transform: translateX(500px);
+        }
+        50%{
+           
+            transform: scale(2);
+        }
+    
+    }
+</style>
+</head>
+<body class="home-body">
+    <header>
+    <nav>
+        <ul>
+            
+            <li><h1>Expedica</h1></li>
+            <li><img src="logo.png" alt="" style="width: 50px;"> </li>
+        </ul>
+       
+        <ul>
+            <a href="home.html">
+                <li>Home</li>
+            </a>
+            <a href="places.html">
+                <li>Places</li>
+            </a>
+            <a href="about.html">
+                <li>About Us</li>
+            </a>
+
+            <a href="contact.html">
+                <li>Contact</li>
+            </a>
+            <a href="login.html">
+                <li>Login</li>
+            </a>
+        </ul>
+    </nav>
+    </header>
+    
+    <div class="container-out">
+        <div class="wrapper">
+            <img src="home images\ocean-waves-crashing.jpg" alt="" style="width: 1000px;">
+            <img src="home images\cover-1500x1000.jpg" alt="" style="width: 1000px;">
+            <img src="home images\beach-sunset-thailand.jpg" alt="">
+            <img src="home images\hiking-the-path-up (1).jpg" alt="">
+
+
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1> "Your trusted partner in global travel."</h1>
+        <h1>"Personalized travel. Professional care."</h1>
+
+    </div>
+    <a href="places.html" class="btn">Start Exploring ...</a>   
+</body>
+
+</html>

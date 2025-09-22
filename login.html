@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expedica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+    <style>
+        .card {
+            text-align: center;
+            padding: 40px;
+            height: 400px;
+        }
+
+        input {
+            width: 350px;
+            height: 40px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0px 0px 30px #333333;
+            font-size: 15px;
+        }
+
+        table {
+            width: 600px;
+            position: relative;
+            left: 230px;
+            top: 50px;
+            margin-bottom: 60px;
+
+        }
+
+        table td {
+            font-size: 20px;
+        }
+
+        select {
+            width: 350px;
+            height: 40px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0px 0px 30px #333333;
+            font-size: 15px;
+
+        }
+
+        button {
+            border-radius: 20px;
+            padding: 10px;
+            background-color: #666666;
+        }
+
+        button:hover {
+            background-color: black;
+            box-shadow: 0 0 30px black;
+
+        }
+
+        #anchor {
+            color: black;
+            text-decoration: underline;
+        }
+
+        #anchor:hover {
+            text-decoration: none;
+            background-color: #F0F0F5;
+            box-shadow: 0 0 20px black;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            overflow: hidden;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Welcome to Expedica!</h1>
+        <h1>Login Required</h1>
+        <table>
+            <tr>
+                <td colspan="2"><input type="text" placeholder="User name"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="password" placeholder="Password"></td>
+            </tr>
+            <tr>
+                <td><button><a href="home.html">Login</a></button></td>
+            </tr>
+        </table>
+        <h3>Don't have an Account? <a href="signup.html" id="">Sign Up</a></h3>
+    </div>
+</body>
+
+</html>

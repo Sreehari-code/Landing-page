@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expedica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+</head>
+<style>
+    .card {
+        text-align: center;
+        height: 480px;
+        padding: 40px;
+        position: absolute;
+        left: 110px;
+        
+        box-shadow: none;
+        
+    }
+
+    input {
+        width: 350px;
+        height: 40px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0px 0px 30px #333333;
+        font-size: 15px;
+    }
+
+    table {
+        width: 600px;
+        position: relative;
+        left: 230px;
+        top: 30px;
+
+    }
+
+    table td {
+        font-size: 20px;
+    }
+
+    select {
+        width: 350px;
+        height: 40px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0px 0px 30px #333333;
+        font-size: 15px;
+
+    }
+
+    button {
+        border-radius: 20px;
+        padding: 10px;
+        background-color: #666666;
+    }
+
+    button:hover {
+        background-color: black;
+        box-shadow: 0 0 30px black;
+
+    }
+
+    textarea {
+        width: 350px;
+        height: 100px;
+    } 
+    body{
+        height: fit-content;
+    }
+</style>
+
+<body>
+    <nav>
+        <h1>Expedica</h1>
+        <ul>
+            <a href="home.html">
+                <li>Home</li>
+            </a>
+            <a href="places.html">
+                <li>Places</li>
+            </a>
+            <a href="about.html">
+                <li>About Us</li>
+            </a>
+
+            <a href="contact.html">
+                <li>Contact</li>
+            </a>
+             <a href="login.html">
+                <li>Login</li>
+            </a>
+        </ul>
+    </nav>
+    <div class="card">
+        <h1>Contact Us!</h1>
+        <table>
+            <tr>
+                <td>Your Name</td>
+                <td><input type="text" placeholder="Name" required></td>
+            </tr>
+            <tr>
+                <td>Email ID</td>
+                <td><input type="email" placeholder="Email" required></td>
+            </tr>
+            <tr>
+                <td>Description</td>
+                <td><textarea name="" id="" required></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button><a href="" onclick="send()">Send</a></button></td>
+            </tr>
+            <tr>
+                <td style="padding-top:30px;">Ph:9876543210</td>
+                <td style="padding-top:30px;">Email:Expedica@gmail.com</td>
+                <td style="padding-top:30px;">
+                    Facebook:www.facebook.com
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script>
+        function send()
+        {
+            alert("Your response is sent successfully...")
+        }
+    </script>
+</body>
+
+</html>
